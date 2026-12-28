@@ -1,0 +1,23 @@
+{
+  "brand": {
+    "name": "Dormot",
+    "link": "dormot.tooling.com.ng",
+    "intro": "An AI front desk that <b>answers and books</b>.",
+    "outro": "Set it up in minutes. <b>It answers around the clock.</b>",
+    "ground": "#eef2fb",
+    "deep": "#141b33",
+    "accent": "#2d63f0",
+    "logo": ""
+  },
+  "apps": {
+    "dash": { "name": "Dormot", "url": "dormot.tooling.com.ng", "pill": "#2d63f0", "bar": "#f4f6fb", "from": -60 }
+  },
+  "scenes": [
+    { "clip": "db-build", "app": "dash", "duration": 20.9, "caption": "Switch on skills and add your prices",
+      "covers": [], "moves": [{ "at": 0.3, "scale": 1.3, "x": 730, "y": 480, "over": 0.8 }, { "at": 19.0, "scale": 1, "x": 800, "y": 500, "over": 0.8 }] },
+    { "clip": "db-chat", "app": "dash", "duration": 19.8, "caption": "Try it as a customer",
+      "covers": [], "moves": [{ "at": 0.6, "scale": 1.4, "x": 728, "y": 470, "over": 0.8 }] },
+    { "clip": "db-bookings", "app": "dash", "duration": 7.2, "caption": "The booking lands in your calendar",
+      "covers": [], "moves": [{ "at": 1.2, "scale": 1.6, "x": 800, "y": 170, "over": 0.8 }] }
+  ]
+}
