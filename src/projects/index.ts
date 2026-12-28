@@ -25,8 +25,8 @@ import type { ProjectComponent } from '../types/project';
 
 /** Every project, in the order the sidebar lists them. */
 const all: Record<string, ProjectComponent> = {
-  'kanta': Kanta,
   'dormot': Dormot,
+  'kanta': Kanta,
   'ucore-os': uCoreOS,
   'omnitool': Omnitool,
   'data-engine': DataEngine,
