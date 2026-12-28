@@ -1,4 +1,5 @@
 import Kanta from './Kanta';
+import Dormot from './Dormot';
 import DataEngine from './DataEngine';
 import TradeCompliance from './TradeCompliance';
 import HuggingFace from './HuggingFace';
@@ -25,6 +26,7 @@ import type { ProjectComponent } from '../types/project';
 /** Every project, in the order the sidebar lists them. */
 const all: Record<string, ProjectComponent> = {
   'kanta': Kanta,
+  'dormot': Dormot,
   'ucore-os': uCoreOS,
   'omnitool': Omnitool,
   'data-engine': DataEngine,
